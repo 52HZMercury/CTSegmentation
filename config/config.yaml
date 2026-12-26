@@ -4,7 +4,7 @@
 data:
   out_dir: "/workdir2/cn24/program/CT_Seg/logs"
   exp_name: "auto"
-  split_json: "metadata/Abdominal_Infrarenal.json"
+  # split_json: "metadata/Abdominal_Infrarenal.json"
   # split_json: "metadata/Abdominal_Suprarenal.json"
   # split_json: "metadata/Ascending_Arch.json"
   # split_json: "metadata/Descending_Thoracic.json"
@@ -15,12 +15,12 @@ data:
   # split_json: "metadata/DIS_Descending_Thoracic.json"
   # split_json: "metadata/neck_STA.json"
   # split_json: "metadata/Upper_limb_vessels.json"
-  # split_json: "metadata/lower_cta.json"
-#  split_json: "metadata/AI-ERCP.json"
-#  split_json: "metadata/SCU_CA.json"
-#  split_json: "metadata/SCU_CAC.json"
-#  split_json: "metadata/CAS2023.json"
-#  split_json: "metadata/cerebrovascular.json"
+  split_json: "metadata/lower_cta.json"
+  # split_json: "metadata/AI-ERCP.json"
+  # split_json: "metadata/SCU_CA.json"
+  # split_json: "metadata/SCU_CAC.json"
+  # split_json: "metadata/CAS2023.json"
+  # split_json: "metadata/cerebrovascular.json"
 
   datasets_key: "training"
   validation_key: "validation"
@@ -55,7 +55,7 @@ loss:
 
 # Device parameters
 device:
-  cuda_device: "cuda:2"  # 可以设置为 "cuda:0", "cuda:1" 等来选择特定GPU，或 "cpu" 使用CPU
+  cuda_device: "cuda:1"  # 可以设置为 "cuda:0", "cuda:1" 等来选择特定GPU，或 "cpu" 使用CPU
 
 # Training hyperparameters
 training:

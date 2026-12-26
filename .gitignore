@@ -1,3 +1,5 @@
 /logs
 /weights
 /.idea
+__pycache__/
+*.py[cod]
